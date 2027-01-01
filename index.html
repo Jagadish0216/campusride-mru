@@ -82,7 +82,7 @@ select,input[type=text],input[type=password],textarea{width:100%;border:1.5px so
 const $=id=>document.getElementById(id), CAMPUS=[17.5622,78.4735];
 const map=L.map('map',{zoomControl:false}).setView(CAMPUS,11);
 L.control.zoom({position:'bottomright'}).addTo(map);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'© OpenStreetMap © CARTO',maxZoom:19}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap © CARTO',maxZoom:19}).addTo(map);
 let DATA=null,route=null,myStop=0,role=null,user=null,line=null,stopLayer=L.layerGroup().addTo(map),busMarkers={},pings={},delayMin=0,watchId=null,demoTimer=null,passengers=0,announcements=[];
 const chan=('BroadcastChannel' in window)?new BroadcastChannel('campusride-v2'):null;
 function toast(m){$('toast').textContent=m;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),3400);}
