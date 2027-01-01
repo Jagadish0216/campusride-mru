@@ -22,7 +22,7 @@ const $=id=>document.getElementById(id);
 const chan=('BroadcastChannel' in window)?new BroadcastChannel('campusride'):null;
 function hav(a,b){const R=6371,d=x=>x*Math.PI/180;const h=Math.sin(d(b[0]-a[0])/2)**2+Math.cos(d(a[0]))*Math.cos(d(b[0]))*Math.sin(d(b[1]-a[1])/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
 async function load(){
- DATA=await (await fetch('../data/routes.json')).json();
+ DATA=await (await fetch('routes.json')).json();
  $('route').innerHTML=DATA.routes.map((r,i)=>`<option value="${i}">${r.name} • Bus ${r.vehicle} • ${r.stops.length} stops</option>`).join('');
  $('route').onchange=()=>select(+$('route').value); select(0);
  if(chan)chan.onmessage=e=>showBus(e.data);
