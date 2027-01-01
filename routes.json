@@ -1,0 +1,3057 @@
+{
+  "source": "https://www.mallareddyuniversity.ac.in/transportation",
+  "routes": [
+    {
+      "id": "route-01",
+      "name": "L B Nagar",
+      "vehicle": "2228",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Sushma (D-Mart)",
+          "time": "7:20AM",
+          "lat": 17.33679,
+          "lng": 78.5741408,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Vanasthalipuram, Vijaywada Highway, Indira Nagar, Chintalkunta, Hayathnagar mandal, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Ranga Reddy, Telangana, 500070, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Astalakshmi Temple Kaman",
+          "time": "7:30AM",
+          "lat": 17.35,
+          "lng": 78.552,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Ashtalakshmi Temple, LB Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Kottapet (PVT Market)",
+          "time": "7:35AM",
+          "lat": 17.365,
+          "lng": 78.535,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Kothapet",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Chaitanyapuri (Bus Stop)",
+          "time": "7:40AM",
+          "lat": 17.3685468,
+          "lng": 78.5329092,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Chaitanyapuri Bus Stop, Orchid Hospital Road, Maruti Nagar, Chaitanyapuri, Ward 22 Chaitanyapuri, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Saroornagar mandal, Ranga Reddy, Telangana, 500035, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Dilshuk Nagar (Kamala Hospital)",
+          "time": "7:45AM",
+          "lat": 17.369,
+          "lng": 78.525,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Dilsukhnagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "TV \u2013 Tower (Malakpet)",
+          "time": "7:50AM",
+          "lat": 17.38,
+          "lng": 78.505,
+          "geocode": {
+            "source": "manual-override",
+            "label": "TV Tower, Malakpet",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Malakpet (D-Mart)",
+          "time": "7:52AM",
+          "lat": 17.3725101,
+          "lng": 78.5067825,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "D Mart malakpet, Vijaywada Highway, Anand Nagar Colony, Malakpet, Ward 27 Akbarbagh, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Amberpet mandal, Hyderabad, Telangana, 500036, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-02",
+      "name": "L B Nagar",
+      "vehicle": "2878",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Nalgonda X Road",
+          "time": "7:45AM",
+          "lat": 17.3753647,
+          "lng": 78.4985746,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nalgonda X Roads, Sir Louis Flyover, Jamal Colony, Ward 26 Old Malakpet, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Amberpet mandal, Hyderabad, Telangana, 500024, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Chadharghat \u2013 Police Station",
+          "time": "7:50AM",
+          "lat": 17.385,
+          "lng": 78.495,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Chaderghat PS",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Koti \u2013 Hospital",
+          "time": "7:55AM",
+          "lat": 17.3932243,
+          "lng": 78.481999,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "District Hospital, King Koti, King Koti, Ramkote, Narayanguda, Ward 79 Himayath Nagar, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Nampally mandal, Hyderabad, Telangana, 500095, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Narayanaguda \u2013 Balaji Sweet",
+          "time": "8:00AM",
+          "lat": 17.3943658,
+          "lng": 78.4899578,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Narayanaguda, Narayanguda Main Road, Lingampally, Narayanguda, Ward 79 Himayath Nagar, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Himayatnagar mandal, Hyderabad, Telangana, 500027, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Himayath Nagar \u2013 Signal",
+          "time": "8:05AM",
+          "lat": 17.3984765,
+          "lng": 78.4864741,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ward 79 Himayath Nagar, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Nampally mandal, Hyderabad, Telangana, 500029, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Liberty",
+          "time": "8:10AM",
+          "lat": 17.407,
+          "lng": 78.4778,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Liberty, Himayatnagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Tank Bund \u2013 Bus Stop (PS)",
+          "time": "8:15AM",
+          "lat": 17.403451,
+          "lng": 78.5785712,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nallacheruvu ( Uppal Mini Tank Bund ), Ward 10 Uppal, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Paradise",
+          "time": "8:20AM",
+          "lat": 17.4437,
+          "lng": 78.4878,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Paradise Circle, Secunderabad",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-03",
+      "name": "B N Reddy",
+      "vehicle": "2291",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "B N Reddy \u2013 Amma Hospital",
+          "time": "7:20AM",
+          "lat": 17.33,
+          "lng": 78.56,
+          "geocode": {
+            "source": "manual-override",
+            "label": "BN Reddy Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Sagar Ring Road",
+          "time": "7:30AM",
+          "lat": 17.345,
+          "lng": 78.545,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Sagar Ring Road, LB Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "L B Nagar \u2013 Srikar Hospital",
+          "time": "7:35AM",
+          "lat": 17.3498071,
+          "lng": 78.5478875,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "L. B. Nagar, Vijaywada Highway, Laxmi Nagar Colony, Saroor Nagar, Ward 18 Lingojiguda, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Saroornagar mandal, Ranga Reddy, Telangana, 500102, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "L B Nagar \u2013 BATA Store",
+          "time": "7:45AM",
+          "lat": 17.3498071,
+          "lng": 78.5478875,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "L. B. Nagar, Vijaywada Highway, Laxmi Nagar Colony, Saroor Nagar, Ward 18 Lingojiguda, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Saroornagar mandal, Ranga Reddy, Telangana, 500102, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Nagole \u2013 Supraja Hospital",
+          "time": "7:50AM",
+          "lat": 17.3775306,
+          "lng": 78.5601231,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nagole, Ward 11 Nagole, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500102, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-04",
+      "name": "L B Nagar",
+      "vehicle": "0419",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Alkapuri \u2013 Signal",
+          "time": "7:40AM",
+          "lat": 17.3662342,
+          "lng": 78.5549781,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Alkapuri, Ward 20 RK Puram, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Saroornagar mandal, Ranga Reddy, Telangana, 500102, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Uppal 1 \u2013 Metro",
+          "time": "7:50AM",
+          "lat": 17.3916207,
+          "lng": 78.5600446,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "METRO, Survey No. 588/1 & 591/1, SuryaNagar Colony Road, Saraswati Colony, Ward 10 Uppal, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500039, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Uppal 2 \u2013 Bus Stop",
+          "time": "7:50AM",
+          "lat": 17.4025091,
+          "lng": 78.5612562,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Uppal, Ward 7 Chilka Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500039, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Survey of India",
+          "time": "7:50AM",
+          "lat": 17.4048317,
+          "lng": 78.5537665,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Survey of India, Uppal Road, Uppal, Ward 7 Chilka Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500039, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Stadium Metro",
+          "time": "7:55AM",
+          "lat": 17.4381708,
+          "lng": 78.5433604,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Stadium, Ward 143 Tarnaka, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Habsiguda \u2013 Metro",
+          "time": "8:00AM",
+          "lat": 17.4154761,
+          "lng": 78.5426918,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Habsiguda, Ward 8 Habsiguda, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500076, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Tarnaka \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.4263175,
+          "lng": 78.5313258,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Tarnaka Bus Stop, Tarnaka Flyover, Mettuguda, Sitaphalmandi, Marredpally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Telangana, 500017, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Diamond Point",
+          "time": "8:15AM",
+          "lat": 17.4624069,
+          "lng": 78.4911418,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Diamond Point, Sikh Village Road, Wahab Nagar, Gunrock Enclave, Tirumalagiri mandal, Hyderabad, Telangana, 500015, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Old Bowenpally",
+          "time": "8:20AM",
+          "lat": 17.4772245,
+          "lng": 78.4849389,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Old Bowenpally Qabristan, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Balanagar mandal, Medchal\u2013Malkajgiri, Telangana, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Pulla Reddy House",
+          "time": "8:25AM",
+          "lat": 17.475,
+          "lng": 78.475,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Pulla Reddy House, Bowenpally",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-05",
+      "name": "Mehdipatnam (MPT)",
+      "vehicle": "9567",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Mehdipatnam (140 Piller)",
+          "time": "7:30AM",
+          "lat": 17.3942627,
+          "lng": 78.4342514,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Mehdipatnam, Ward 70 Mehdipatnam, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Asif Nagar mandal, Hyderabad, Telangana, 500008, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Langar House Bypass Road (100 Piller)",
+          "time": "7:37AM",
+          "lat": 17.375,
+          "lng": 78.425,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Langar House",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Mehdipatnam Bus Stand (018 Piller)",
+          "time": "7:50AM",
+          "lat": 17.392,
+          "lng": 78.433,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Mehdipatnam Bus Stand",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Life Style (CM Camp Office)",
+          "time": "8:05AM",
+          "lat": 17.3553027,
+          "lng": 78.4734877,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "life style, Charminar Road, Ward 33 Moghalpura, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Charminar mandal, Hyderabad, Telangana, 500065, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Rasulpura \u2013 Police Station",
+          "time": "8:12AM",
+          "lat": 17.445,
+          "lng": 78.485,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Rasoolpura PS",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-06",
+      "name": "Mehdipatnam (MPT)",
+      "vehicle": "2881",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "NMDC Stop",
+          "time": "7:35AM",
+          "lat": 17.405,
+          "lng": 78.445,
+          "geocode": {
+            "source": "manual-override",
+            "label": "NMDC, Masab Tank",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Masab Tank",
+          "time": "7:40AM",
+          "lat": 17.4029622,
+          "lng": 78.450754,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Masab Tank, Ward 74 Ahmed Nagar, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Asif Nagar mandal, Hyderabad, Telangana, 500028, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Virinchi Hospital",
+          "time": "7:40AM",
+          "lat": 17.4080948,
+          "lng": 78.4514943,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Virinchi Hospitals, Road Number 1, Masab Tank, Ward 93 Banjara Hills, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Shaikpet mandal, Hyderabad, Telangana, 500034, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Care Hospital",
+          "time": "7:45AM",
+          "lat": 17.4125284,
+          "lng": 78.4504035,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Care Hospital, Road Number 1, Sri Ram Nagar Colony, Ward 93 Banjara Hills, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Shaikpet mandal, Hyderabad, Telangana, 500034, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "GVK Mall",
+          "time": "7:45AM",
+          "lat": 17.416,
+          "lng": 78.448,
+          "geocode": {
+            "source": "manual-override",
+            "label": "GVK One, Banjara Hills",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Ameerpet \u2013 Big Bazar",
+          "time": "7:50AM",
+          "lat": 17.4375012,
+          "lng": 78.4482505,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ameerpet, Ward 98 Ameerpet, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Ameerpet mandal, Hyderabad, Telangana, 500038, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Maitrivanam",
+          "time": "7:55AM",
+          "lat": 17.4352963,
+          "lng": 78.4456334,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Maitrivanam Junction, Ameerpet, Ward 98 Ameerpet, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Ameerpet mandal, Hyderabad, Telangana, 500038, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "S R Nagar \u2013 Bus Stop",
+          "time": "8:00AM",
+          "lat": 17.4374277,
+          "lng": 78.443449,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "S.R.Nagar Bus Stop, Yousufguda main road, Yellareddyguda, Somajiguda, Ward 97 Somajiguda, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Ameerpet mandal, Hyderabad, Telangana, 500038, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "ESI \u2013 Hospital",
+          "time": "8:05AM",
+          "lat": 17.4319117,
+          "lng": 78.5519321,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "ESI hospital, Ram Reddy Colony, Nacharam, Ward 6 Nacharam, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500076, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Erragadda \u2013 Gokul Thaeter",
+          "time": "8:10AM",
+          "lat": 17.4487999,
+          "lng": 78.4356074,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Erragadda, Ward 101 Erragadda, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Khairatabad mandal, Hyderabad, Telangana, 500045, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Moosapet \u2013 Y Junction",
+          "time": "8:15AM",
+          "lat": 17.4699702,
+          "lng": 78.4380293,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Moosapet Y Junction - Balanagar Road, Sriram Nagar, Idpl, Ward 120 Balanagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500037, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 12,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-07",
+      "name": "UPPAL Parking",
+      "vehicle": "8898",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Uppal Parking",
+          "time": "7:25AM",
+          "lat": 17.3998974,
+          "lng": 78.5604582,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Uppal Metro Station Parking (towards LB Nagar), Inner Ring Road, Saraswati Colony, Ward 10 Uppal, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500039, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Maredpally \u2013 U Turn",
+          "time": "7:30AM",
+          "lat": 17.4459816,
+          "lng": 78.5082611,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "E Maredpally Road, East Marredpally, Marredpally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Telangana, 500026, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Boduppal \u2013 Kaman",
+          "time": "7:33AM",
+          "lat": 17.3988408,
+          "lng": 78.5366218,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Boduppal-IV, Satyanarayana Swamy Temple Road, Nehru Nagar, Ward 9 Ramanthapur, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500013, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Ferozguda \u2013 Kaman",
+          "time": "7:35AM",
+          "lat": 17.4646179,
+          "lng": 78.4616333,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ferozguda, Idpl, Ward 120 Balanagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Balanagar mandal, Medchal\u2013Malkajgiri, Telangana, 500037, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Uppal \u2013 Ring Road",
+          "time": "7:45AM",
+          "lat": 17.4025065,
+          "lng": 78.5594709,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Uppal Ring Road, Inner Ring Road, Prashanth Nagar, Uppal, Ward 7 Chilka Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500039, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Seethapal Mandi",
+          "time": "8:00AM",
+          "lat": 17.435,
+          "lng": 78.515,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Seethapalmandi",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Chilakalaguda X Road",
+          "time": "8:05AM",
+          "lat": 17.4330819,
+          "lng": 78.5061505,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Chilakalaguda circle, Chilkalguda, Ward 147 Bansilapet, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500025, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Sangeetha School",
+          "time": "8:10AM",
+          "lat": 17.435,
+          "lng": 78.51,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Sangeetha School, Chilkalguda",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-08",
+      "name": "6 / No (Chey Number)",
+      "vehicle": "8658",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Ali Caf\u00e9",
+          "time": "7:30AM",
+          "lat": 17.4542841,
+          "lng": 78.4109675,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ali Cafe, borabanda allahapur road, Allapur, Ward 103 Borabanda, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500018, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Sri Ramana Theatre \u2013 Amaberpet",
+          "time": "7:35AM",
+          "lat": 17.432,
+          "lng": 78.52,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Ramana Theatre, Amberpet",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "6 No. (Chey Number)",
+          "time": "7:35AM",
+          "lat": 17.432,
+          "lng": 78.523,
+          "geocode": {
+            "source": "manual-override",
+            "label": "6 No, Amberpet",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Shivam road",
+          "time": "7:45AM",
+          "lat": 17.4047536,
+          "lng": 78.515302,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Shivam Road, DD Colony, Ram Nagar, Ward 84 Bagh Amberpet, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Musheerabad mandal, Hyderabad, Telangana, 500044, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Ram Nagar \u2013 Bus Stop",
+          "time": "7:48AM",
+          "lat": 17.4114232,
+          "lng": 78.5076081,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ram Nagar, Ward 86 Musheerabad, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Musheerabad mandal, Hyderabad, Telangana, 500020, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "VST",
+          "time": "7:50AM",
+          "lat": 17.418,
+          "lng": 78.498,
+          "geocode": {
+            "source": "manual-override",
+            "label": "VST, RTC X Roads",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "RTC \u2013 X Road",
+          "time": "7:55AM",
+          "lat": 17.4069869,
+          "lng": 78.4965166,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "RTC X Road, Jawahar Nagar, Ward 89 Gandhinagar, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Musheerabad mandal, Hyderabad, Telangana, 500020, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Golconda \u2013 X Road",
+          "time": "8:00AM",
+          "lat": 17.3873294,
+          "lng": 78.4057336,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Golconda, Ward 67 Golconda, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Golconda mandal, Hyderabad, Telangana, 500008, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Musheerabad \u2013 Metro Station",
+          "time": "8:03AM",
+          "lat": 17.4191423,
+          "lng": 78.4985732,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Musheerabad, Zamistanpur, Ward 88 Bholakpur, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Musheerabad mandal, Hyderabad, Telangana, 500020, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Bhoiguda \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.4274096,
+          "lng": 78.4991294,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "New Bhoiguda Timber Depot Lane, Boiguda, Marredpally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Telangana, 500025, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "ChilakalaGuda \u2013 X Road",
+          "time": "8:10AM",
+          "lat": 17.4330819,
+          "lng": 78.5061505,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Chilakalaguda circle, Chilkalguda, Ward 147 Bansilapet, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500025, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 12,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-09",
+      "name": "BHEL (Girls)",
+      "vehicle": "2290",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Patan Cheruvu \u2013 Government Hospital",
+          "time": "7:50AM",
+          "lat": 17.53,
+          "lng": 78.265,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Patancheru Govt Hospital",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "R C Puram \u2013 Bus Stop",
+          "time": "7:55AM",
+          "lat": 17.5119542,
+          "lng": 78.284427,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "R C Puram, NH65, Beeramguda Junction, Ward 112 Ramachandrapuram, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Ramachandrapuram mandal, Sangareddy, Telangana, 502032, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Bheeramguda \u2013 Kamaan",
+          "time": "8:00AM",
+          "lat": 17.5124663,
+          "lng": 78.3036857,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Subcentre Bheeramguda, Main road, Masjid Banda, Ward 106 Serilingampally, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Sangareddy, Telangana, 500084, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Ashok Nagar \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.498,
+          "lng": 78.308,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Ashok Nagar, Ramachandrapuram",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Jyothi Nagar \u2013 Bus Stop",
+          "time": "8:10AM",
+          "lat": 17.5,
+          "lng": 78.318,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Jyothi Nagar, BHEL",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "BHEL",
+          "time": "8:10AM",
+          "lat": 17.495,
+          "lng": 78.32,
+          "geocode": {
+            "source": "manual-override",
+            "label": "BHEL, Ramachandrapuram",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-10",
+      "name": "BHEL (Boys)",
+      "vehicle": "0433",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Patan Cheruvu \u2013 Government Hospital",
+          "time": "7:50AM",
+          "lat": 17.53,
+          "lng": 78.265,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Patancheru Govt Hospital",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "R C Puram \u2013 Bus Stop",
+          "time": "7:55AM",
+          "lat": 17.5119542,
+          "lng": 78.284427,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "R C Puram, NH65, Beeramguda Junction, Ward 112 Ramachandrapuram, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Ramachandrapuram mandal, Sangareddy, Telangana, 502032, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Bheeramguda \u2013 Khamman",
+          "time": "8:00AM",
+          "lat": 17.5124663,
+          "lng": 78.3036857,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Subcentre Bheeramguda, Main road, Masjid Banda, Ward 106 Serilingampally, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Sangareddy, Telangana, 500084, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Ashok Nagar \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.498,
+          "lng": 78.308,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Ashok Nagar, Ramachandrapuram",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Jyothi Nagar \u2013 Bus Stop",
+          "time": "8:10AM",
+          "lat": 17.5,
+          "lng": 78.318,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Jyothi Nagar, BHEL",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "BHEL",
+          "time": "8:10AM",
+          "lat": 17.495,
+          "lng": 78.32,
+          "geocode": {
+            "source": "manual-override",
+            "label": "BHEL, Ramachandrapuram",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-11",
+      "name": "BHEL (Girls)",
+      "vehicle": "2879",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Chanda Nagar \u2013 Bus Stop",
+          "time": "7:55AM",
+          "lat": 17.4936092,
+          "lng": 78.3246428,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Chanda Nagar, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500050, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Gangaram \u2013 Signal",
+          "time": "8:00AM",
+          "lat": 17.4943345,
+          "lng": 78.3295685,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Gangaram, Chanda Nagar, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500019, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Deepthi Sri Nagar \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.4953362,
+          "lng": 78.3405813,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Deepthi Sri Nagar, Allwyn - Gangaram Road Mumbai Highway, Sri Ram Nagar Colony, Ward 110 Chandanagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500050, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Madinaguda \u2013 Vijetha Super Market",
+          "time": "8:10AM",
+          "lat": 17.4917948,
+          "lng": 78.342306,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Madinaguda, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500049, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Miayapur \u2013 K S Bakery",
+          "time": "8:15AM",
+          "lat": 17.497,
+          "lng": 78.35,
+          "geocode": {
+            "source": "manual-override",
+            "label": "KS Bakery, Miyapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Maktha \u2013 Co-Cocola",
+          "time": "8:20AM",
+          "lat": 17.5145101,
+          "lng": 78.3486469,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Maktha Ambedkar Statue, Miyapur-Janapriya West City Road, Swarnapuri Colony, Miyapur, Ward 108 Miyapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500049, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Volvo",
+          "time": "8:20AM",
+          "lat": 17.513,
+          "lng": 78.342,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Volvo, Miyapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Bollarum \u2013 Signal",
+          "time": "8:23AM",
+          "lat": 17.545,
+          "lng": 78.365,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Bollarum, Bachupally road",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Bachupally \u2013 Bus Stop",
+          "time": "8:30AM",
+          "lat": 17.536648,
+          "lng": 78.3644736,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "akashra junior college, bachupally, Nizampet Road, Nizampet, Bachupally mandal, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Bowrampet \u2013 Kaaman",
+          "time": "8:35AM",
+          "lat": 17.56,
+          "lng": 78.36,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Bowrampet",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-12",
+      "name": "BHEL (Boys)",
+      "vehicle": "4379",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Chanda Nagar \u2013 Bus Stop",
+          "time": "7:55AM",
+          "lat": 17.4936092,
+          "lng": 78.3246428,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Chanda Nagar, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500050, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Gangaram \u2013 Signal",
+          "time": "8:00AM",
+          "lat": 17.4943345,
+          "lng": 78.3295685,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Gangaram, Chanda Nagar, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500019, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Deepthi Sri Nagar \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.4953362,
+          "lng": 78.3405813,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Deepthi Sri Nagar, Allwyn - Gangaram Road Mumbai Highway, Sri Ram Nagar Colony, Ward 110 Chandanagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500050, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Madinaguda \u2013 Vijetha Super Market",
+          "time": "8:10AM",
+          "lat": 17.4917948,
+          "lng": 78.342306,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Madinaguda, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500049, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Miyapur \u2013 K S Bakeri",
+          "time": "8:15AM",
+          "lat": 17.497,
+          "lng": 78.35,
+          "geocode": {
+            "source": "manual-override",
+            "label": "KS Bakery, Miyapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Maktha \u2013 Co-Cocola",
+          "time": "8:20AM",
+          "lat": 17.5145101,
+          "lng": 78.3486469,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Maktha Ambedkar Statue, Miyapur-Janapriya West City Road, Swarnapuri Colony, Miyapur, Ward 108 Miyapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500049, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Volvo",
+          "time": "8:20AM",
+          "lat": 17.513,
+          "lng": 78.342,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Volvo, Miyapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Bollarum \u2013 Signal",
+          "time": "8:23AM",
+          "lat": 17.545,
+          "lng": 78.365,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Bollarum, Bachupally road",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Bachupally \u2013 Bus Stop",
+          "time": "8:30AM",
+          "lat": 17.536648,
+          "lng": 78.3644736,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "akashra junior college, bachupally, Nizampet Road, Nizampet, Bachupally mandal, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Bowrampet \u2013 Kamaan",
+          "time": "8:35AM",
+          "lat": 17.56,
+          "lng": 78.36,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Bowrampet",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-13",
+      "name": "Hi-Tech City",
+      "vehicle": "1201",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Raidurgam \u2013 Police Station",
+          "time": "7:55AM",
+          "lat": 17.4233422,
+          "lng": 78.380577,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Raidurgam, Cyberabad, Old Bombay Highway, Madhapur, Ward 104 Kondapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500104, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Nissan \u2013 Show Room",
+          "time": "8:00AM",
+          "lat": 17.438,
+          "lng": 78.385,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Nissan, Raidurg",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "NIA",
+          "time": "8:05AM",
+          "lat": 17.455,
+          "lng": 78.382,
+          "geocode": {
+            "source": "manual-override",
+            "label": "NIA, Madhapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "7th Phase, KPHB",
+          "time": "8:10AM",
+          "lat": 17.4744949,
+          "lng": 78.3865887,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "kphb 7th phase road, APHB Colony, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500085, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Cuber Towers",
+          "time": "8:15AM",
+          "lat": 17.45,
+          "lng": 78.38,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Cyber Towers, Hitech City",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Malaysian Township",
+          "time": "8:20AM",
+          "lat": 17.4793451,
+          "lng": 78.391366,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Malaysian Township, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "HMT Hills Entrance",
+          "time": "8:20AM",
+          "lat": 17.505,
+          "lng": 78.395,
+          "geocode": {
+            "source": "manual-override",
+            "label": "HMT Hills",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "HMT Hills Near MNR College",
+          "time": "8:23AM",
+          "lat": 17.508,
+          "lng": 78.398,
+          "geocode": {
+            "source": "manual-override",
+            "label": "MNR College, HMT Hills",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Nexa Show Room, Tulasi Nagar",
+          "time": "8:30AM",
+          "lat": 17.52,
+          "lng": 78.395,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Nexa, Pragathi Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Pragathi Nagar \u2013 Vijetha Super Market",
+          "time": "8:35AM",
+          "lat": 17.5200154,
+          "lng": 78.3968876,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Pragathi Nagar, Bachupally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-14",
+      "name": "Kondapur",
+      "vehicle": "2286",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Chirag \u2013 Public School",
+          "time": "7:45AM",
+          "lat": 17.46,
+          "lng": 78.36,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Chirag School, Kondapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Kothaguda - X Road",
+          "time": "7:55AM",
+          "lat": 17.458705,
+          "lng": 78.3638803,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Kothaguda, Ward 104 Kondapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500084, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Kondapur \u2013 RTA Office",
+          "time": "8:00AM",
+          "lat": 17.472253,
+          "lng": 78.365155,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Kondapur RTA Office, Hafeezpet to KPHB Road, Marthanda Nagar, Kondapur, Ward 107 Madhapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500084, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Hafeezpet Bridge",
+          "time": "8:05AM",
+          "lat": 17.485,
+          "lng": 78.365,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Hafeezpet Bridge",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Allwyn \u2013 X Road",
+          "time": "8:10AM",
+          "lat": 17.5000611,
+          "lng": 78.4149447,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "ssd grammer high school, Plot Number 23 , Near Allwyn Colony 'X' Roads ,Sai Nagar colony, Jagathgiri Gutta Road, Saptagiri Colony, Kukatpally, Ward 124 Alwyn Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Pragathi Nagar \u2013 Elephant Circle",
+          "time": "8:20AM",
+          "lat": 17.5200154,
+          "lng": 78.3968876,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Pragathi Nagar, Bachupally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Pragathi Nagar \u2013 Kakathiya Nagar",
+          "time": "8:25AM",
+          "lat": 17.5200154,
+          "lng": 78.3968876,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Pragathi Nagar, Bachupally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Pragathi Nagar \u2013 Aleep Center",
+          "time": "8:30AM",
+          "lat": 17.5200154,
+          "lng": 78.3968876,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Pragathi Nagar, Bachupally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Pragathi Nagar \u2013 Exit Khamman",
+          "time": "8:35AM",
+          "lat": 17.5200154,
+          "lng": 78.3968876,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Pragathi Nagar, Bachupally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Pragathi Nagar \u2013 Bharat Petrol Bank",
+          "time": "8:40AM",
+          "lat": 17.5200154,
+          "lng": 78.3968876,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Pragathi Nagar, Bachupally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-15",
+      "name": "Malkajgiri",
+      "vehicle": "2289",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Malkajgiri \u2013 Bus Stop",
+          "time": "7:35AM",
+          "lat": 17.4498327,
+          "lng": 78.5366468,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Malkajgiri Bus Stop, Malkajgiri X Road, Maruti Nagar, Ward 140 Malkajgiri, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500017, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Anutex",
+          "time": "7:38AM",
+          "lat": 17.449,
+          "lng": 78.531,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Anutex, Malkajgiri",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Anandh Bagh \u2013 X Road",
+          "time": "7:40AM",
+          "lat": 17.4593619,
+          "lng": 78.5360999,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Anandh Bagh, Malkajgiri Road, Safilguda, Ward 137 Vinayak Nagar, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500056, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Krupa Complex",
+          "time": "7:42AM",
+          "lat": 17.46521,
+          "lng": 78.5385377,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Krupa Complex, Malkajgiri - Neredmet Road, Ganesh Nagar, Safilguda, Ward 140 Malkajgiri, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500056, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Vinayak Nagar \u2013 Bus Stop",
+          "time": "7:45AM",
+          "lat": 17.469273,
+          "lng": 78.5391171,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Vinayak Nagar, vinayak nagar road, Santoshi Mata Colony, Safilguda, Ward 137 Vinayak Nagar, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500056, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Old P S \u2013 Vasavi Bakery",
+          "time": "7:48AM",
+          "lat": 17.3793149,
+          "lng": 78.5033872,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ward 26 Old Malakpet, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Amberpet mandal, Hyderabad, Telangana, 500036, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Neredmet \u2013 Railway Gate",
+          "time": "7:50AM",
+          "lat": 17.470446,
+          "lng": 78.5360054,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Neredmet, Ward 140 Malkajgiri, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500056, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Neredmet \u2013 X Road",
+          "time": "7:55AM",
+          "lat": 17.470446,
+          "lng": 78.5360054,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Neredmet, Ward 140 Malkajgiri, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500056, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "R K Puram \u2013 Bus Stop",
+          "time": "8:00AM",
+          "lat": 17.4793721,
+          "lng": 78.5324401,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "R K Puram Flyover, Gandhi Nagar, Neredmet, Ward 136 Neredmet, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500056, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Tirumalgiri \u2013 X Road",
+          "time": "8:05AM",
+          "lat": 17.475,
+          "lng": 78.505,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Tirumalagiri X Roads",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-16",
+      "name": "ECIL",
+      "vehicle": "0654",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Housing Board Colony \u2013 NTR",
+          "time": "7:40AM",
+          "lat": 17.47,
+          "lng": 78.555,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Housing Board Colony, Moula Ali",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Moula-ali \u2013 Bus Stop",
+          "time": "7:45AM",
+          "lat": 17.46171,
+          "lng": 78.5571396,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Moula Ali, Ward 138 Moula Ali, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Malkajgiri mandal, Medchal\u2013Malkajgiri, Telangana, 500040, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "A S Rao Nagar \u2013 Bus Stop",
+          "time": "7:53AM",
+          "lat": 17.4799497,
+          "lng": 78.5568336,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "A.S. Rao Nagar, Sainikpuri-ECIL Main Road, Vijayapuri, Ward 2 Dr A S Rao Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Kapra mandal, Medchal\u2013Malkajgiri, Telangana, 500062, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Sharadha \u2013 Bus Stop",
+          "time": "7:57AM",
+          "lat": 17.4814044,
+          "lng": 78.5543219,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Sharadha (karur vysya kamaan), sainathpuram road, Geetha Nagar, AS Rao Nagar, Ward 2 Dr A S Rao Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Kapra mandal, Medchal\u2013Malkajgiri, Telangana, 500062, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Vayapuri \u2013 RTC Bus Stop",
+          "time": "8:00AM",
+          "lat": 17.505,
+          "lng": 78.545,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Vayupuri, Sainikpuri",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "SainikpuriDefence Colony \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.5,
+          "lng": 78.54,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Sainikpuri Defence Colony",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Yapral 1st Stop",
+          "time": "8:08AM",
+          "lat": 17.515,
+          "lng": 78.535,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Yapral",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Kompally \u2013 X Road",
+          "time": "8:40AM",
+          "lat": 17.5354868,
+          "lng": 78.5096979,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Bolarum to Kompally Road, Brindavan Colony, Bolarum, Ward 133 Macha Bolarum, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500100, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Dhulapally",
+          "time": "8:45AM",
+          "lat": 17.555,
+          "lng": 78.465,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Dhulapally",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-17",
+      "name": "ECIL",
+      "vehicle": "0430",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Nagaram \u2013 Nala",
+          "time": "7:30AM",
+          "lat": 17.4910113,
+          "lng": 78.613677,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nagaram sarpanch house, Rampally Main Road, Nagaram, Hyderabad, Keesara mandal, Medchal\u2013Malkajgiri, Telangana, 500083, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Vijaya Hospital",
+          "time": "7:35AM",
+          "lat": 17.49,
+          "lng": 78.59,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Vijaya Hospital, Nagaram ECIL",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Chakripuram \u2013 Bus Stop",
+          "time": "7:37AM",
+          "lat": 17.479746,
+          "lng": 78.5887984,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Chakripuram Road, Nagarjuna Nagar Colony, Kushaiguda, Ward 3 Cherlapally, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Kapra mandal, Medchal\u2013Malkajgiri, Telangana, 500083, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "KushaiGuda \u2013 D Mart",
+          "time": "7:43AM",
+          "lat": 17.4825451,
+          "lng": 78.5726444,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Kushaiguda, Ward 3 Cherlapally, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Kapra mandal, Medchal\u2013Malkajgiri, Telangana, 500103, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "ECIL \u2013 Shivam Temple",
+          "time": "7:53AM",
+          "lat": 17.4638135,
+          "lng": 78.576092,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Sainikpuri-ECIL Main Road, Kushaiguda, Ward 3 Cherlapally, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500040, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Radhika Multiplex",
+          "time": "8:00AM",
+          "lat": 17.475,
+          "lng": 78.565,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Radhika Multiplex, ECIL",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Balaji Nagar \u2013 X Road",
+          "time": "8:05AM",
+          "lat": 17.410314,
+          "lng": 78.4812607,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Sri Balaji Solitaire, Indira Park Road, Aravinda Nagar, Kavadiguda, Ward 90 Kavadiguda, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Himayatnagar mandal, Hyderabad, Telangana, 500029, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Kowkur \u2013 Bus Stop",
+          "time": "8:10AM",
+          "lat": 17.5248934,
+          "lng": 78.5355319,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Kowkur, Ward 133 Macha Bolarum, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500087, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Risala Bazar",
+          "time": "8:20AM",
+          "lat": 17.535,
+          "lng": 78.505,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Risala Bazar, Bolarum",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Bollarum \u2013 Railway Gate",
+          "time": "8:30AM",
+          "lat": 17.5216284,
+          "lng": 78.5162616,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Urban Primary Health Centre, Bollarum, Stewart Road, Lakadwala Colony, Bolarum, Alwal mandal, Hyderabad, Telangana, 500094, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 11,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-18",
+      "name": "ECIL",
+      "vehicle": "5899",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Nagaram",
+          "time": "7:40AM",
+          "lat": 17.4910113,
+          "lng": 78.613677,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nagaram sarpanch house, Rampally Main Road, Nagaram, Hyderabad, Keesara mandal, Medchal\u2013Malkajgiri, Telangana, 500083, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Dubai Building \u2013 Bus Stop",
+          "time": "7:45AM",
+          "lat": 17.495,
+          "lng": 78.6,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Dubai Building, Nagaram",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Dhammaiguda \u2013 X Road",
+          "time": "7:48AM",
+          "lat": 17.51,
+          "lng": 78.59,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Dammaiguda X Roads",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Ambedkar Nagar \u2013 Bus Stop",
+          "time": "7:50AM",
+          "lat": 17.4755797,
+          "lng": 78.4856559,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ambedkar Statue, Hasmathpet bus stop road, HAL Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Balanagar mandal, Medchal\u2013Malkajgiri, Telangana, 500015, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Nobel School",
+          "time": "7:55AM",
+          "lat": 17.515,
+          "lng": 78.585,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Nobel School, Dammaiguda",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Chennapur \u2013 X Road",
+          "time": "7:57AM",
+          "lat": 17.52,
+          "lng": 78.57,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Chennapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Chennapur \u2013 Ring Road",
+          "time": "8:00AM",
+          "lat": 17.522,
+          "lng": 78.568,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Chennapur Ring Road",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Balaji Nagar \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.485,
+          "lng": 78.575,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Balaji Nagar, ECIL",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Water Tank",
+          "time": "8:10AM",
+          "lat": 17.53,
+          "lng": 78.56,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Water Tank, ECIL area (approx)",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 10,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-19",
+      "name": "Mothi Nagar",
+      "vehicle": "2214",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Yousufguda \u2013 Check Post",
+          "time": "7:50AM",
+          "lat": 17.4376017,
+          "lng": 78.4282397,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "SGB Model High School, 8-3-228/N/I, Check Post Yousufguda, Hyderabad, Telangana 500045, Street Number 4, Yousufguda, Ward 99 Vengal Rao Nagar, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Khairatabad mandal, Hyderabad, Telangana, 500045, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Rahmat Nagar \u2013 Near Statue",
+          "time": "7:53AM",
+          "lat": 17.46,
+          "lng": 78.435,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Rahmat Nagar, Yousufguda",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Karmika Nagar",
+          "time": "7:57AM",
+          "lat": 17.465,
+          "lng": 78.438,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Karmika Nagar, Moti Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Sri Ram Nagar",
+          "time": "8:00AM",
+          "lat": 17.46,
+          "lng": 78.44,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Sri Ram Nagar, Moti Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Mothi Nagar",
+          "time": "8:05AM",
+          "lat": 17.4547202,
+          "lng": 78.4229318,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Mothi Nagar Community Hall, Moti Nagar Main road, Panduranga Rao Colony, Moosapet, Ward 117 Moosapet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Balanagar mandal, Medchal\u2013Malkajgiri, Telangana, 500018, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Pandurana Nagar",
+          "time": "8:07AM",
+          "lat": 17.462,
+          "lng": 78.442,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Panduranga Nagar, Moti Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Janapriya",
+          "time": "8:10AM",
+          "lat": 17.465,
+          "lng": 78.445,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Janapriya, Moti Nagar",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Bharat Nagar",
+          "time": "8:13AM",
+          "lat": 17.464041,
+          "lng": 78.4300928,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Bharat Nagar, Bharath Nagar Station Road, Bhavani Nagar, Bharath Nagar, Ward 118 Fateh Nagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Balanagar mandal, Medchal\u2013Malkajgiri, Telangana, 500018, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-20",
+      "name": "KPHB",
+      "vehicle": "2288",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Kukatpally - Forum Mall",
+          "time": "7:50AM",
+          "lat": 17.4930841,
+          "lng": 78.4054408,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Kukatpally, Ward 122 Vivekananda Nagar Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Manjeera Mall",
+          "time": "7:55AM",
+          "lat": 17.4899592,
+          "lng": 78.3931159,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Lulu Mall, JNTU Malaysian Twp Flyover, Phase 3, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500085, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "JNT University",
+          "time": "8:00AM",
+          "lat": 17.494,
+          "lng": 78.391,
+          "geocode": {
+            "source": "manual-override",
+            "label": "JNTU Kukatpally",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "KPHB \u2013 Bus Stop",
+          "time": "8:05AM",
+          "lat": 17.4939602,
+          "lng": 78.4008412,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "KPHB, Nizampet - JNTU Road Mumbai Highway, KPHB Colony, Ward 115 Balaji Nagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Kukatpally \u2013 Metro Station",
+          "time": "8:10AM",
+          "lat": 17.4852053,
+          "lng": 78.4115793,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Kukatpally Metro, Kukkatpally Main Road - Mumbai Highway, Sumitra Nagar, Kukatpally, Ward 122 Vivekananda Nagar Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Metro Mart",
+          "time": "8:15AM",
+          "lat": 17.4855577,
+          "lng": 78.3582242,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "D Mart, Madinaguda, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500049, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-21",
+      "name": "KPHB",
+      "vehicle": "2723",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Vivekananda Statue \u2013 Kamaan",
+          "time": "8:10AM",
+          "lat": 17.4907914,
+          "lng": 78.4075587,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Vivekananda Statue, Kukkatpally Main Road - Mumbai Highway, Chaitanya Nagar, Kukatpally, Ward 122 Vivekananda Nagar Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Reliance Fresh",
+          "time": "8:15AM",
+          "lat": 17.505,
+          "lng": 78.385,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Reliance Fresh, Allwyn Colony",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Ramalayam Temple",
+          "time": "8:17AM",
+          "lat": 17.502,
+          "lng": 78.388,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Ramalayam, Allwyn Colony",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "K L Bar",
+          "time": "8:20AM",
+          "lat": 17.505,
+          "lng": 78.39,
+          "geocode": {
+            "source": "manual-override",
+            "label": "KL Bar, Allwyn Colony",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Balaji Sweets \u2013 Allwyn Colony",
+          "time": "8:22AM",
+          "lat": 17.506,
+          "lng": 78.386,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Balaji Sweets, Allwyn Colony",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Jagadgiri Gutta",
+          "time": "8:25AM",
+          "lat": 17.515,
+          "lng": 78.375,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Jagadgirigutta",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-22",
+      "name": "Bala Nagar",
+      "vehicle": "6976",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "BBR \u2013 Hospital",
+          "time": "8:00AM",
+          "lat": 17.4642455,
+          "lng": 78.4571122,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "\u0c2c\u0c3f\u0c2c\u0c3f\u0c06\u0c30\u0c4d \u0c38\u0c42\u0c2a\u0c30\u0c4d \u0c38\u0c4d\u0c2a\u0c46\u0c37\u0c32\u0c3f\u0c1f\u0c40 \u0c39\u0c3e\u0c38\u0c4d\u0c2a\u0c3f\u0c1f\u0c32\u0c4d, Balanagar Main Road, Ferozguda, Idpl, Ward 120 Balanagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Balanagar mandal, Medchal\u2013Malkajgiri, Telangana, 500011, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Bala Nagar \u2013 Bus Stop",
+          "time": "8:15AM",
+          "lat": 17.4768224,
+          "lng": 78.4219645,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Balanagar, Kukkatpally Main Road - Mumbai Highway, Habeeb Nagar, Ward 115 Balaji Nagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500047, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "IDPL \u2013 Petrol Pump",
+          "time": "8:20AM",
+          "lat": 17.4806031,
+          "lng": 78.4517703,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Idpl, Ward 120 Balanagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Balanagar mandal, Medchal\u2013Malkajgiri, Telangana, 500037, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Ganesh Nagar \u2013 Bus Stop",
+          "time": "8:25AM",
+          "lat": 17.4916892,
+          "lng": 78.4514832,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ganesh Nagar Bus Stop, Jeedimetla Main Road, Chandra Nagar, Ward 131 Quthbullapur, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Chintal \u2013 Bus Stop",
+          "time": "8:27AM",
+          "lat": 17.495486,
+          "lng": 78.4523872,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Chintal Bus stop, Ward 131 Quthbullapur, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-23",
+      "name": "Alwal",
+      "vehicle": "0429",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Alwal - Dairy Form Road",
+          "time": "7:40AM",
+          "lat": 17.5022292,
+          "lng": 78.5088584,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Alwal, Ward 134 Alwal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500010, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Teachers Colony \u2013 Traffic Signal",
+          "time": "7:43AM",
+          "lat": 17.505,
+          "lng": 78.5,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Teachers Colony, Alwal",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Lothukunta \u2013 Bus Stop",
+          "time": "8:00AM",
+          "lat": 17.495,
+          "lng": 78.505,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Lothukunta, Alwal",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Alwal \u2013 Mee Seva",
+          "time": "8:10AM",
+          "lat": 17.5022292,
+          "lng": 78.5088584,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Alwal, Ward 134 Alwal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500010, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Alwal \u2013 Sree Bakery",
+          "time": "8:15AM",
+          "lat": 17.5022292,
+          "lng": 78.5088584,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Alwal, Ward 134 Alwal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500010, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Alwal \u2013 IG Statue",
+          "time": "8:20AM",
+          "lat": 17.5022292,
+          "lng": 78.5088584,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Alwal, Ward 134 Alwal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500010, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "F B Nagar",
+          "time": "8:24AM",
+          "lat": 17.5,
+          "lng": 78.495,
+          "geocode": {
+            "source": "manual-override",
+            "label": "FB Nagar, Alwal",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Loyola College",
+          "time": "8:25AM",
+          "lat": 17.5034419,
+          "lng": 78.4845482,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Loyola Junior College, Suchitra Road, Kistamma Enclave, Alwal, Ward 133 Macha Bolarum, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 9,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-24",
+      "name": "Nizampet",
+      "vehicle": "8299",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Nizampet \u2013 X Road Vijetha Super Market",
+          "time": "7:40AM",
+          "lat": 17.5041959,
+          "lng": 78.3876505,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nizampet Road, Nagarjuna Homes, Satavahana Nagar, Ward 123 Hydernagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Nizampet \u2013 Raghavendra Function Hall",
+          "time": "7:45AM",
+          "lat": 17.5041959,
+          "lng": 78.3876505,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nizampet Road, Nagarjuna Homes, Satavahana Nagar, Ward 123 Hydernagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Nizampet \u2013 Reliance Smart",
+          "time": "7:50AM",
+          "lat": 17.5041959,
+          "lng": 78.3876505,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nizampet Road, Nagarjuna Homes, Satavahana Nagar, Ward 123 Hydernagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Nizampet \u2013 Temple Bus Stop",
+          "time": "8:00AM",
+          "lat": 17.5041959,
+          "lng": 78.3876505,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Nizampet Road, Nagarjuna Homes, Satavahana Nagar, Ward 123 Hydernagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "GokarajuRangaju",
+          "time": "8:05AM",
+          "lat": 17.535,
+          "lng": 78.365,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Gokaraju Rangaraju, Bachupally",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Rajeev Gandhi Nagar",
+          "time": "8:10AM",
+          "lat": 17.525,
+          "lng": 78.375,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Rajeev Gandhi Nagar, Bachupally",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Bachupally \u2013 X Road",
+          "time": "8:20AM",
+          "lat": 17.536648,
+          "lng": 78.3644736,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "akashra junior college, bachupally, Nizampet Road, Nizampet, Bachupally mandal, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-25",
+      "name": "Shapur",
+      "vehicle": "2551",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Shapur \u2013 Bharat Petrol Pump",
+          "time": "8:30AM",
+          "lat": 17.5173373,
+          "lng": 78.4450956,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Shapur Nagar, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Shapur \u2013 Sub Station",
+          "time": "8:35AM",
+          "lat": 17.5173373,
+          "lng": 78.4450956,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Shapur Nagar, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Jeedimetla \u2013 Petrol Pump",
+          "time": "8:40AM",
+          "lat": 17.519687,
+          "lng": 78.4468876,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Jeedimetla (Basthi Dawakhana), Jeedimetla Main Road, IDA Jeedimetla, Ward 130 Subash Nagar, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500055, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Suraram \u2013 Bank of India",
+          "time": "8:45AM",
+          "lat": 17.5360946,
+          "lng": 78.4186386,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Ward 129 Suraram, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-26",
+      "name": "Bowenpally",
+      "vehicle": "2880",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Bowenpally PS",
+          "time": "8:10AM",
+          "lat": 17.472,
+          "lng": 78.478,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Bowenpally PS",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "MMR Garden",
+          "time": "8:15AM",
+          "lat": 17.49,
+          "lng": 78.482,
+          "geocode": {
+            "source": "manual-override",
+            "label": "MMR Garden, Suchitra",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Suchitra",
+          "time": "8:20AM",
+          "lat": 17.5022569,
+          "lng": 78.4837671,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Suchitra Road, Kistamma Enclave, Alwal, Ward 134 Alwal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+            "confidence": "low-locality"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Jeedimetla \u2013 Bus Stop",
+          "time": "8:30AM",
+          "lat": 17.5266275,
+          "lng": 78.44044,
+          "geocode": {
+            "source": "osm-nominatim",
+            "label": "Jeedimetla Bus Stop, Jeedimetla Main Road, IDA Jeedimetla, Ward 130 Subash Nagar, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500055, India",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Balaji Hospital",
+          "time": "8:33AM",
+          "lat": 17.505,
+          "lng": 78.445,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Balaji Hospital, Jeedimetla",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Cineplanet \u2013 Bus Stop",
+          "time": "8:38AM",
+          "lat": 17.515,
+          "lng": 78.478,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Cineplanet, Kompally",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 7,
+          "name": "Prajay \u2013 Bus Stop",
+          "time": "8:40AM",
+          "lat": 17.51,
+          "lng": 78.48,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Prajay, Suchitra Kompally",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 8,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-27",
+      "name": "SANGAREDDY",
+      "vehicle": "2550",
+      "stops": [
+        {
+          "seq": 1,
+          "name": "Sangareddy Chowrastha",
+          "time": "7:20AM",
+          "lat": 17.624,
+          "lng": 78.091,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Sangareddy Chowrasta",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 2,
+          "name": "Kandhi",
+          "time": "7:25AM",
+          "lat": 17.59,
+          "lng": 78.13,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Kandi, Sangareddy",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 3,
+          "name": "Rudhraram (Getham University)",
+          "time": "7:45AM",
+          "lat": 17.56,
+          "lng": 78.165,
+          "geocode": {
+            "source": "manual-override",
+            "label": "GITAM, Rudraram",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 4,
+          "name": "Isnapur",
+          "time": "7:55AM",
+          "lat": 17.545,
+          "lng": 78.205,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Isnapur",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 5,
+          "name": "Muttangi (Outer ring road)",
+          "time": "8:05AM",
+          "lat": 17.54,
+          "lng": 78.25,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Muttangi ORR",
+            "confidence": "medium"
+          }
+        },
+        {
+          "seq": 6,
+          "name": "Malla Reddy University (MRUH)",
+          "time": "9:00AM",
+          "lat": 17.5622,
+          "lng": 78.4735,
+          "geocode": {
+            "source": "manual-override",
+            "label": "Malla Reddy University, Maisammaguda",
+            "confidence": "medium"
+          }
+        }
+      ]
+    }
+  ],
+  "generated": "2027-01-01",
+  "campus": {
+    "name": "Malla Reddy University",
+    "lat": 17.5622,
+    "lng": 78.4735
+  },
+  "accuracy_note": "Stop coordinates are OSM locality/landmark geocodes, not surveyed pickup points. Verify each stop with transport office / on-ground GPS before pilot. Driver mobile numbers from PDF deliberately excluded."
+}

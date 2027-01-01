@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampusRide MRU — Live Bus Tracking</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>body{font-family:system-ui;margin:0}#map{height:58vh}header{background:#0b3d91;color:#fff;padding:12px 16px}
+select,button{padding:10px;margin:6px;font-size:15px}.panel{padding:10px 16px}.warn{color:#8a5a00;font-size:13px}
+#stops{columns:2;font-size:14px}@media(max-width:700px){#stops{columns:1}}</style></head>
+<body><header><h2 style="margin:0">CampusRide MRU</h2><div>Official MRU routes • live GPS • student / driver / admin</div></header>
+<div class="panel">
+<select id="route"></select><select id="mystop"></select>
+<button id="driver">▶ Start trip (real GPS)</button>
+<button id="demo">Demo simulation</button><button id="end">End</button>
+<div id="status">No live trip yet.</div><div id="eta"></div>
+<p class="warn">Stop pins = OpenStreetMap locality geocodes, not surveyed pickup points. Verify with transport office before pilot. Driver mobiles from PDF excluded.</p>
+</div><div id="map"></div><div class="panel"><h3>Stops & timings</h3><ol id="stops"></ol></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const map=L.map('map').setView([17.5622,78.4735],11);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}).addTo(map);
+let DATA,route,line,markers=[],bus=null,watchId=null,demoTimer=null;
+const $=id=>document.getElementById(id);
+const chan=('BroadcastChannel' in window)?new BroadcastChannel('campusride'):null;
+function hav(a,b){const R=6371,d=x=>x*Math.PI/180;const h=Math.sin(d(b[0]-a[0])/2)**2+Math.cos(d(a[0]))*Math.cos(d(b[0]))*Math.sin(d(b[1]-a[1])/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
+async function load(){
+ DATA=await (await fetch('../data/routes.json')).json();
+ $('route').innerHTML=DATA.routes.map((r,i)=>`<option value="${i}">${r.name} • Bus ${r.vehicle} • ${r.stops.length} stops</option>`).join('');
+ $('route').onchange=()=>select(+$('route').value); select(0);
+ if(chan)chan.onmessage=e=>showBus(e.data);
+}
+async function select(i){
+ route=DATA.routes[i]; markers.forEach(m=>map.removeLayer(m));markers=[];if(line)map.removeLayer(line);
+ const pts=route.stops.filter(s=>s.lat!=null);
+ pts.forEach(s=>markers.push(L.marker([s.lat,s.lng]).addTo(map).bindPopup(`<b>${s.name}</b><br>${s.time}<br><small>${s.geocode.confidence} geocode</small>`)));
+ $('mystop').innerHTML=route.stops.map((s,j)=>`<option value="${j}">${s.time} ${s.name}</option>`).join('');
+ $('stops').innerHTML=route.stops.map(s=>`<li>${s.time} — ${s.name}${s.lat==null?' (not mapped)':''}</li>`).join('');
+ // OSRM road route through stops (real roads, like Google Maps path)
+ try{const coords=pts.map(s=>s.lng+','+s.lat).join(';');
+  const j=await (await fetch(`https://router.project-osrm.org/route/v1/driving/${coords}?overview=full&geometries=geojson`)).json();
+  const r=j.routes[0];line=L.polyline(r.geometry.coordinates.map(c=>[c[1],c[0]]),{color:'#0b3d91',weight:5}).addTo(map);
+  $('status').textContent=`Road route ${(r.distance/1000).toFixed(1)} km • ~${Math.round(r.duration/60)} min (OSRM, no traffic)`;
+ }catch(e){line=L.polyline(pts.map(s=>[s.lat,s.lng]),{color:'#0b3d91',dashArray:'6'}).addTo(map);}
+ map.fitBounds(line.getBounds(),{padding:[30,30]});
+}
+function showBus(p){
+ if(p.routeId!==route.id)return;
+ if(!bus)bus=L.marker([p.lat,p.lng],{icon:L.divIcon({html:'🚌',className:'',iconSize:[30,30]})}).addTo(map);
+ bus.setLatLng([p.lat,p.lng]);
+ const stop=route.stops[+$('mystop').value];
+ if(stop.lat!=null){const km=hav([p.lat,p.lng],[stop.lat,stop.lng])*1.35;
+  $('eta').innerHTML=`<b>ETA to ${stop.name}: ~${Math.round(km/(p.speedKmh>5?p.speedKmh:24)*60)} min</b> (${km.toFixed(1)} km road est.)`;}
+ $('status').textContent=(p.demo?'DEMO simulation • ':'Live GPS • ')+new Date(p.at).toLocaleTimeString();
+}
+function publish(p){showBus(p);if(chan)chan.postMessage(p);localStorage.setItem('campusride-'+p.routeId,JSON.stringify(p));}
+$('driver').onclick=()=>{
+ if(!navigator.geolocation)return alert('GPS not available');
+ watchId=navigator.geolocation.watchPosition(pos=>publish({routeId:route.id,lat:pos.coords.latitude,lng:pos.coords.longitude,
+  speedKmh:(pos.coords.speed||0)*3.6,at:Date.now()}),e=>alert(e.message),{enableHighAccuracy:true,maximumAge:5000});
+ $('status').textContent='Waiting for GPS fix… allow location.';};
+$('demo').onclick=()=>{let i=0;const pts=route.stops.filter(s=>s.lat!=null);
+ demoTimer=setInterval(()=>{if(i>=pts.length)return clearInterval(demoTimer);
+  publish({routeId:route.id,lat:pts[i].lat,lng:pts[i].lng,speedKmh:28,at:Date.now(),demo:true});i++;},2000);};
+$('end').onclick=()=>{if(watchId)navigator.geolocation.clearWatch(watchId);clearInterval(demoTimer);$('status').textContent='Trip ended.';};
+load();
+</script></body></html>
